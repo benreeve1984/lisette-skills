@@ -1,0 +1,42 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+
+# Node
+node_modules/
+package-lock.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing artifacts
+*.docx
+*.pdf
+*.pptx
+*.xlsx
+!skills/**/*.docx
+!skills/**/*.pdf
+!skills/**/*.pptx
+!skills/**/*.xlsx
+

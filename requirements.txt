@@ -1,0 +1,29 @@
+# Core dependencies for agent_skills.py
+python-frontmatter
+
+# PDF processing (pdf skill)
+pypdf
+pdf2image
+Pillow
+
+# Excel/Spreadsheet (xlsx skill)
+openpyxl
+
+# PowerPoint (pptx skill)
+python-pptx
+
+# Document processing (docx, pptx skills - OOXML)
+defusedxml
+
+# GIF creation (slack-gif-creator skill)
+imageio
+numpy
+
+# Web testing (webapp-testing skill)
+playwright
+
+# Skill validation (skill-creator skill)
+pyyaml
+
+# Compatibility
+six
